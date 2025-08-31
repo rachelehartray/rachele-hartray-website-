@@ -1,0 +1,122 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-shadow: 3px 3px 3px black;
+}
+body, header {
+    margin: 0;
+    padding: 0;
+}
+
+.image-text-container{
+    position: relative;
+    width: 100%;
+    font-family: 'Times New Roman', Times, serif;
+    overflow: hidden;
+}
+
+
+body {
+    font-family: 'cursive'; 
+    background-color: #78a6d8;
+    color: #333;
+    line-height: 1.6;
+ top: 0%
+
+}
+.homepage {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.painting-home {
+    width:100%;
+    height: auto;
+    display: block;
+}
+.homepage-bottom{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+h1 {
+    font-size: 2.5em;
+}
+
+.weird-text {
+    color: rgb(232, 65, 24);
+    text-shadow: 6px 6px 6px;
+}
+h2 {
+    font-size: 2em;
+    color: #333;
+}
+
+p {
+    font-size: 1.2em;
+}
+
+section {
+    padding: 20px;
+    margin: 10px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.paintings-button {
+    padding: 10px;
+color: blue;
+border-color: #78a6d8;
+}
+.paintings-button:hover { 
+color: yellow ;
+text-shadow: 3px 3px 3px black;
+}
+.video-button:hover { 
+color: yellow ;
+text-shadow: 3px 3px 3px black;
+}
+.video-button {
+    padding: 10px;
+color: blue;
+border-color: #78a6d8;
+}
+.textiles-button:hover { 
+color: yellow ;
+text-shadow: 3px 3px 3px black;
+}
+.drawing-button {
+    padding: 10px;
+color: blue;
+border-color: #78a6d8;
+}
+.drawing-button:hover { 
+color: yellow ;
+text-shadow: 3px 3px 3px black;
+}
+.sculpture-button:hover { 
+color: yellow ;
+text-shadow: 3px 3px 3px black;
+}
+.sketchbook-button {
+    padding: 10px;
+color: blue;
+border-color: #78a6d8;
+}
+.sketchbook-button:hover { 
+color: yellow ;
+text-shadow: 3px 3px 3px black;
+}
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: rgb(255, 0, 0);
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+}
